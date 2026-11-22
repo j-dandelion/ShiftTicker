@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">ShiftTicker</string>
+    <string name="invalid_settings">Check settings: hourly rate must be positive (up to $1,000,000), overtime 0–168 hours, interval 1–60 minutes, duration 5–60 seconds, and meal 0–180 minutes.</string>
+    <string name="permissions_ready">Notifications and supported lock-screen permissions are enabled.</string>
+    <string name="settings_unavailable">This settings screen is unavailable on your device.</string>
+</resources>
